@@ -1,15 +1,15 @@
 {
-  "unavailableArticleCount": 10,
+  "unavailableArticleCount": 15,
   "fiscalYear": 2026,
   "yearStart": "2026-04-01",
   "yearEnd": "2027-03-31",
-  "generatedAt": "2026-10-18T13:33:50+09:00",
+  "generatedAt": "2026-11-08T15:00:04+09:00",
   "sourceUrl": "https://www.nfuca-tokyo.jp/seminar.html",
   "schedule": "毎週日曜日 09:17（日本時間）",
   "events": [
     {
       "report": true,
-      "scheduleNote": "開催報告から確認",
+      "scheduleNote": "開催報告から確認 / 元記事を再確認できないため前回情報を掲載（確認日時：2026-10-18T13:33:50+09:00）",
       "id": "2403-0",
       "title": "かけこみ相談会~4月編~",
       "category": "東京ブロック",
@@ -30,7 +30,9 @@
         "date": "本日は4月20日(月)に開催された「かけこみ相談会~4月編~」の開催報告を発信します。",
         "deadline": []
       },
-      "notes": []
+      "notes": [],
+      "lastVerifiedAt": "2026-10-18T13:33:50+09:00",
+      "sourceUnavailable": true
     },
     {
       "report": true,
@@ -89,15 +91,14 @@
       "startDate": "2026-05-07",
       "endDate": "2026-05-07",
       "time": "",
-      "venue": "オンライン(Zoom)",
-      "deadline": "2026-05-04",
-      "deadlineTime": "終日",
+      "venue": "",
+      "deadline": null,
+      "deadlineTime": "",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2476.html",
-      "deadlineSourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2399.html",
+      "deadlineSourceUrl": null,
       "publishedAt": "2026-07-02",
       "sources": [
-        "https://www.nfuca-tokyo.jp/news/news_detail_2476.html",
-        "https://www.nfuca-tokyo.jp/news/news_detail_2399.html"
+        "https://www.nfuca-tokyo.jp/news/news_detail_2476.html"
       ],
       "evidence": {
         "date": "本日は5月7日(木)に開催されました、",
@@ -130,30 +131,27 @@
       "notes": []
     },
     {
-      "report": false,
-      "scheduleNote": "",
-      "id": "2417-0",
+      "report": true,
+      "scheduleNote": "開催報告から確認",
+      "id": "2460-0",
       "title": "第1回集まれ!むさっしーず",
       "category": "武蔵野エリア",
       "startDate": "2026-05-09",
       "endDate": "2026-05-09",
-      "time": "12:30~17:30 / 16:30",
+      "time": "",
       "venue": "東京外国語大学 食堂",
       "deadline": "2026-05-07",
       "deadlineTime": "終日",
-      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2417.html",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2460.html",
       "deadlineSourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2417.html",
-      "publishedAt": "2026-05-01",
+      "publishedAt": "2026-06-18",
       "sources": [
         "https://www.nfuca-tokyo.jp/news/news_detail_2460.html",
         "https://www.nfuca-tokyo.jp/news/news_detail_2417.html"
       ],
       "evidence": {
-        "date": "〇日時:5月9日(土)12:30~17:30(16:30~懇親会)",
-        "deadline": [
-          "本セミナーは、学生委員会の役割を再確認しつつ、自大学生協の取り組みを紹介し合いながら武蔵野エリアの学生委員会同士の交流を深めていく企画となっております。より多くの学生委員に参加してもらいたいため、申込締切を5月7日(木) 終日に延長しました!",
-          "・申込締切:2026年5月7日(木) 終日※延長しました!"
-        ]
+        "date": "本日は5月9日(土)に開催されました、",
+        "deadline": []
       },
       "notes": []
     },
@@ -252,7 +250,6 @@
       "deadlineSourceUrl": null,
       "publishedAt": "2026-06-10",
       "sources": [
-        "https://www.nfuca-tokyo.jp/news/news_detail_2403.html",
         "https://www.nfuca-tokyo.jp/news/news_detail_2452.html"
       ],
       "evidence": {
@@ -270,15 +267,14 @@
       "startDate": "2026-05-30",
       "endDate": "2026-05-31",
       "time": "",
-      "venue": "千葉大学 西千葉キャンパス",
-      "deadline": "2026-05-15",
-      "deadlineTime": "終日",
+      "venue": "",
+      "deadline": null,
+      "deadlineTime": "",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2541.html",
-      "deadlineSourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2396.html",
+      "deadlineSourceUrl": null,
       "publishedAt": "2026-09-18",
       "sources": [
-        "https://www.nfuca-tokyo.jp/news/news_detail_2541.html",
-        "https://www.nfuca-tokyo.jp/news/news_detail_2396.html"
+        "https://www.nfuca-tokyo.jp/news/news_detail_2541.html"
       ],
       "evidence": {
         "date": "本日は5月30日(土)、31日(日)に開催されました、",
@@ -367,7 +363,7 @@
     },
     {
       "report": false,
-      "scheduleNote": "",
+      "scheduleNote": "元記事を再確認できないため前回情報を掲載（確認日時：2026-10-18T13:33:50+09:00）",
       "id": "2428-0",
       "title": "第9回事業と新学期活動全国交流会",
       "category": "連合会・共済連",
@@ -389,7 +385,9 @@
           "締切:6月2日(火)"
         ]
       },
-      "notes": []
+      "notes": [],
+      "lastVerifiedAt": "2026-10-18T13:33:50+09:00",
+      "sourceUnavailable": true
     },
     {
       "report": false,
@@ -595,7 +593,6 @@
       "deadlineSourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2474.html",
       "publishedAt": "2026-07-01",
       "sources": [
-        "https://www.nfuca-tokyo.jp/news/news_detail_2404.html",
         "https://www.nfuca-tokyo.jp/news/news_detail_2446.html",
         "https://www.nfuca-tokyo.jp/news/news_detail_2471.html",
         "https://www.nfuca-tokyo.jp/news/news_detail_2474.html"
@@ -861,7 +858,6 @@
       "publishedAt": "2026-06-30",
       "sources": [
         "https://www.nfuca-tokyo.jp/news/news_detail_2415.html",
-        "https://www.nfuca-tokyo.jp/news/news_detail_2425.html",
         "https://www.nfuca-tokyo.jp/news/news_detail_2462.html",
         "https://www.nfuca-tokyo.jp/news/news_detail_2472.html"
       ],
@@ -1328,10 +1324,10 @@
       "endDate": "2026-10-31",
       "time": "10:00~12:30",
       "venue": "大学生協杉並会館 地下会議室",
-      "deadline": null,
-      "deadlineTime": "",
+      "deadline": "2026-10-28",
+      "deadlineTime": "23:59",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2546.html",
-      "deadlineSourceUrl": null,
+      "deadlineSourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2546.html",
       "publishedAt": "2026-09-30",
       "sources": [
         "https://www.nfuca-tokyo.jp/news/news_detail_2508.html",
@@ -1339,7 +1335,9 @@
       ],
       "evidence": {
         "date": "◯日時:10月31日(土) 10:00~12:30",
-        "deadline": []
+        "deadline": [
+          "期日の10月28日(水)23:59までにご回答をお願いいたします。欠席の場合でも必ずご回答ください。(10/23加筆・回答締切を延長しました!)"
+        ]
       },
       "notes": []
     },
@@ -1353,7 +1351,7 @@
       "endDate": "2026-10-31",
       "time": "13:30~17:45",
       "venue": "大学生協杉並会館",
-      "deadline": "2026-10-23",
+      "deadline": "2026-10-28",
       "deadlineTime": "23:59",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2545.html",
       "deadlineSourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2545.html",
@@ -1365,7 +1363,7 @@
       "evidence": {
         "date": "日時:2026年10月31日(土)13:30~17:45",
         "deadline": [
-          "参加申し込み期限は、10月23日(金)23:59までです。"
+          "参加申し込み期限は、10月28日(水)23:59までです。(10/23加筆・申込締切を延長しました!)"
         ]
       },
       "notes": []
@@ -1424,24 +1422,27 @@
     {
       "report": false,
       "scheduleNote": "",
-      "id": "2547-0",
+      "id": "2572-0",
       "title": "第2回南エリアミーティング",
       "category": "南エリア",
       "startDate": "2026-11-15",
       "endDate": "2026-11-15",
       "time": "12:30~17:30",
-      "venue": "東京農業大学 (小田急小田原線 経堂駅から徒歩約15分)",
-      "deadline": null,
-      "deadlineTime": "",
-      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2547.html",
-      "deadlineSourceUrl": null,
-      "publishedAt": "2026-09-25",
+      "venue": "東京農業大学 世田谷キャンパス (小田急小田原線 経堂駅から徒歩約15分)",
+      "deadline": "2026-11-11",
+      "deadlineTime": "23:59",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2572.html",
+      "deadlineSourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2572.html",
+      "publishedAt": "2026-10-19",
       "sources": [
-        "https://www.nfuca-tokyo.jp/news/news_detail_2547.html"
+        "https://www.nfuca-tokyo.jp/news/news_detail_2547.html",
+        "https://www.nfuca-tokyo.jp/news/news_detail_2572.html"
       ],
       "evidence": {
-        "date": "日程:11月15日(日)12:30~17:30 (時間は予定となります)",
-        "deadline": []
+        "date": "日時:11月15日(日)12:30~17:30 (時間は変更の可能性があります)",
+        "deadline": [
+          "締め切りは11月11日(水)23:59までとなっております。"
+        ]
       },
       "notes": []
     },
@@ -1498,6 +1499,30 @@
     {
       "report": false,
       "scheduleNote": "",
+      "id": "2587-0",
+      "title": "読書のいずみミーティング",
+      "category": "連合会・共済連",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-26",
+      "time": "18:30~20:30 / 2時",
+      "venue": "Zoomによるオンライン会議形式",
+      "deadline": null,
+      "deadlineTime": "",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2587.html",
+      "deadlineSourceUrl": null,
+      "publishedAt": "2026-11-06",
+      "sources": [
+        "https://www.nfuca-tokyo.jp/news/news_detail_2587.html"
+      ],
+      "evidence": {
+        "date": "日時:2026年11月26日(木)18:30~20:30(2時間)",
+        "deadline": []
+      },
+      "notes": []
+    },
+    {
+      "report": false,
+      "scheduleNote": "",
       "id": "2567-0",
       "title": "東京ブロック大会2026",
       "category": "東京ブロック",
@@ -1516,6 +1541,30 @@
       ],
       "evidence": {
         "date": "〇日時:12月5日(土)11:00~18:00",
+        "deadline": []
+      },
+      "notes": []
+    },
+    {
+      "report": false,
+      "scheduleNote": "",
+      "id": "2570-0",
+      "title": "第4回東京ブロック共済推進委員会",
+      "category": "東京ブロック",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "time": "10:00~14:00",
+      "venue": "大学生協杉並会館",
+      "deadline": null,
+      "deadlineTime": "",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2570.html",
+      "deadlineSourceUrl": null,
+      "publishedAt": "2026-10-15",
+      "sources": [
+        "https://www.nfuca-tokyo.jp/news/news_detail_2570.html"
+      ],
+      "evidence": {
+        "date": "日時:12月6日(日)10:00~14:00",
         "deadline": []
       },
       "notes": []
@@ -1539,85 +1588,125 @@
     {
       "title": "かけこみ相談会~4月編~（元記事の確認）",
       "category": "東京ブロック",
-      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2400.html",
-      "publishedAt": "2026-10-18",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2403.html",
+      "publishedAt": "2026-11-08",
       "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
     },
     {
-      "title": "第1回分野セミナー（元記事の確認）",
+      "title": "かけこみ相談会~4月編~（元記事の確認）",
       "category": "東京ブロック",
-      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2393.html",
-      "publishedAt": "2026-10-18",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2400.html",
+      "publishedAt": "2026-11-08",
       "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
     },
     {
-      "title": "北甲エリアミーティング（元記事の確認）",
+      "title": "春のエリアミーティング（元記事の確認）",
       "category": "北甲エリア",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2399.html",
-      "publishedAt": "2026-10-18",
+      "publishedAt": "2026-11-08",
+      "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
+    },
+    {
+      "title": "第1回集まれ!むさっしーず（元記事の確認）",
+      "category": "武蔵野エリア",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2417.html",
+      "publishedAt": "2026-11-08",
       "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
     },
     {
       "title": "ICA-AP地域イマージョンプログラム｜事前ミーティング（元記事の確認）",
       "category": "連合会・共済連",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2398.html",
-      "publishedAt": "2026-10-18",
+      "publishedAt": "2026-11-08",
       "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
     },
     {
       "title": "生協スクール2026（元記事の確認）",
       "category": "東京ブロック",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2396.html",
-      "publishedAt": "2026-10-18",
+      "publishedAt": "2026-11-08",
+      "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
+    },
+    {
+      "title": "第9回事業と新学期活動全国交流会（元記事の確認）",
+      "category": "連合会・共済連",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2428.html",
+      "publishedAt": "2026-11-08",
+      "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
+    },
+    {
+      "title": "新学期スタート会議2026（元記事の確認）",
+      "category": "東京ブロック",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2404.html",
+      "publishedAt": "2026-11-08",
+      "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
+    },
+    {
+      "title": "第44回全国大学生協共済セミナー（元記事の確認）",
+      "category": "連合会・共済連",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2425.html",
+      "publishedAt": "2026-11-08",
+      "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
+    },
+    {
+      "title": "記事 2393（元記事の確認）",
+      "category": "東京ブロック",
+      "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2393.html",
+      "publishedAt": "2026-11-08",
       "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
     },
     {
       "title": "記事 2388（元記事の確認）",
       "category": "南エリア",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2388.html",
-      "publishedAt": "2026-10-18",
+      "publishedAt": "2026-11-08",
       "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
     },
     {
       "title": "記事 2395（元記事の確認）",
       "category": "武蔵野エリア",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2395.html",
-      "publishedAt": "2026-10-18",
+      "publishedAt": "2026-11-08",
       "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
     },
     {
       "title": "記事 2392（元記事の確認）",
       "category": "連合会・共済連",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2392.html",
-      "publishedAt": "2026-10-18",
+      "publishedAt": "2026-11-08",
       "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
     },
     {
       "title": "記事 2386（元記事の確認）",
       "category": "東京ブロック",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2386.html",
-      "publishedAt": "2026-10-18",
+      "publishedAt": "2026-11-08",
       "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
     },
     {
       "title": "記事 2384（元記事の確認）",
       "category": "北甲エリア",
       "sourceUrl": "https://www.nfuca-tokyo.jp/news/news_detail_2384.html",
-      "publishedAt": "2026-10-18",
+      "publishedAt": "2026-11-08",
       "reason": "公式記事を再取得できませんでした（HTTP 401）。現在取得できる別の案内を優先し、主な出典も取得できない予定は前回確認日時を付けて保持しています。"
     }
   ],
   "warnings": [
+    "https://www.nfuca-tokyo.jp/news/news_detail_2403.html",
     "https://www.nfuca-tokyo.jp/news/news_detail_2400.html",
-    "https://www.nfuca-tokyo.jp/news/news_detail_2393.html",
     "https://www.nfuca-tokyo.jp/news/news_detail_2399.html",
+    "https://www.nfuca-tokyo.jp/news/news_detail_2417.html",
     "https://www.nfuca-tokyo.jp/news/news_detail_2398.html",
     "https://www.nfuca-tokyo.jp/news/news_detail_2396.html",
+    "https://www.nfuca-tokyo.jp/news/news_detail_2428.html",
+    "https://www.nfuca-tokyo.jp/news/news_detail_2404.html",
+    "https://www.nfuca-tokyo.jp/news/news_detail_2425.html",
+    "https://www.nfuca-tokyo.jp/news/news_detail_2393.html",
     "https://www.nfuca-tokyo.jp/news/news_detail_2388.html",
     "https://www.nfuca-tokyo.jp/news/news_detail_2395.html",
     "https://www.nfuca-tokyo.jp/news/news_detail_2392.html",
     "https://www.nfuca-tokyo.jp/news/news_detail_2386.html",
     "https://www.nfuca-tokyo.jp/news/news_detail_2384.html"
   ],
-  "articleCount": 115
+  "articleCount": 104
 }
